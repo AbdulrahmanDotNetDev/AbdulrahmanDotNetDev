@@ -1,6 +1,6 @@
 # Hi, I'm Abdulrahman Nasser
 
-**Junior .NET Backend Developer | C# | ASP.NET Core | SQL**
+**Junior .NET Developer | C# | ASP.NET Core | SQL**
 
 I build business applications with C# and .NET, with practical experience in desktop software and ongoing work on ASP.NET Core backend systems.
 
