@@ -16,13 +16,13 @@ My current focus is backend development, relational database design, and buildin
 
 ## Selected Projects
 
-### [StorePilot](https://github.com/AbdulrahmanFrontend/StorePilot)
+### [StorePilot](https://github.com/AbdulrahmanDotNetDev/StorePilot)
 A retail management system under active development, built with ASP.NET Core Web API, EF Core, SQLite, React, and TypeScript. The current work focuses on the application foundation and initial system features.
 
-### [AutoParts Pro](https://github.com/AbdulrahmanFrontend/AutoParts-Pro)
+### [AutoParts Pro](https://github.com/AbdulrahmanDotNetDev/AutoParts-Pro)
 A Windows desktop management application developed for a real automotive spare-parts business using C#, WinForms, ADO.NET, and SQLite.
 
-### [DevToolkit](https://github.com/AbdulrahmanFrontend/DevToolkit)
+### [DevToolkit](https://github.com/AbdulrahmanDotNetDev/DevToolkit)
 A collection of reusable .NET Framework libraries for shared data access, logging, validation, and desktop application components.
 
 ## Connect
