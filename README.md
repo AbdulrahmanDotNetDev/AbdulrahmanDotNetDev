@@ -27,5 +27,5 @@ A collection of reusable .NET Framework libraries for shared data access, loggin
 
 ## Connect
 
-- **LinkedIn:** [Abdulrahman Nasser](https://www.linkedin.com/in/abdulrahman-abdelstar-935213371)
+- **LinkedIn:** [Abdulrahman Nasser](https://www.linkedin.com/in/abdulrahman-nasser-935213371)
 - **Email:** [abdulrahman.abdelstar@gmail.com](mailto:abdulrahman.abdelstar@gmail.com)
